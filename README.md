@@ -6,7 +6,7 @@ Questions or a tour missing? Contact gis@spsseg.org.
 
 Browse this list as a web page: https://alex-spsseg.github.io/spsseg_tours/
 
-Updated December 6, 2026 at 2:40 PM
+Updated December 6, 2026 at 2:41 PM
 
 ## WRIA 10: 2026whiteriverfloat
 
@@ -137,7 +137,7 @@ All tours for this site: https://alex-spsseg.github.io/wria13_UpperDeschutesSpaw
 
 * [Upper Deschutes Tribs Site Visit (44.3 cfs)](https://alex-spsseg.github.io/wria13_UpperDeschutesSpawnerSurvey/20261028/) (132 stops, visited 10/28/2026)
 
-## WRIA 14: Bay Shore Preserve
+## WRIA 14: Bayshore Preserve
 
 All tours for this site: https://alex-spsseg.github.io/wria14_bayshorepreserve/tours.html
 
