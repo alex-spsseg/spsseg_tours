@@ -6,7 +6,7 @@ Questions or a tour missing? Contact gis@spsseg.org.
 
 Browse this list as a web page: https://alex-spsseg.github.io/spsseg_tours/
 
-Updated November 9, 2026 at 1:55 PM
+Updated December 6, 2026 at 2:40 PM
 
 ## WRIA 10: 2026whiteriverfloat
 
@@ -71,7 +71,7 @@ All tours for this site: https://alex-spsseg.github.io/wria12_nearshoreassessmen
 
 ### Tours
 
-* [Ruston Way / Pt. Defiance Site Visits (+2ft tide)](https://alex-spsseg.github.io/wria12_nearshoreassessment/20261020/) (22 stops, visited 10/20/2026)
+* [Ruston Way / Pt. Defiance Site Visits (+2ft tide)](https://alex-spsseg.github.io/wria12_nearshoreassessment/20261020/) (32 stops, visited 10/20/2026)
 
 ## WRIA 13 - Deschutes River Ranch
 
@@ -136,6 +136,14 @@ All tours for this site: https://alex-spsseg.github.io/wria13_UpperDeschutesSpaw
 ### Tours
 
 * [Upper Deschutes Tribs Site Visit (44.3 cfs)](https://alex-spsseg.github.io/wria13_UpperDeschutesSpawnerSurvey/20261028/) (132 stops, visited 10/28/2026)
+
+## WRIA 14: Bay Shore Preserve
+
+All tours for this site: https://alex-spsseg.github.io/wria14_bayshorepreserve/tours.html
+
+### Tours
+
+* [CLT Bayshore Preserve Site Visit (+3ft tide)](https://alex-spsseg.github.io/wria14_bayshorepreserve/20261105/) (88 stops, visited 11/5/2026)
 
 ## WRIA 14: Kennedy Creek
 
